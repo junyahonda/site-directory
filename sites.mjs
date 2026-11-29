@@ -36,6 +36,12 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Scale',
+    url: 'https://scale.junyahonda.com/',
+    summary: 'Scale any recipe up or down in seconds and keep your recipes saved on your phone.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
