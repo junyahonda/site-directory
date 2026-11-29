@@ -24,6 +24,18 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Gift List',
+    url: 'https://gifts.junyahonda.com/',
+    summary: 'Plan thoughtful gifts for the people in your life in a private list that stays on your device.',
+    status: 'live',
+  },
+  {
+    name: 'Streak',
+    url: 'https://streak.junyahonda.com/',
+    summary: 'Check off daily habits and New Year’s resolutions with one tap and watch your streaks grow.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
