@@ -42,6 +42,12 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Pack',
+    url: 'https://pack.junyahonda.com/',
+    summary: 'Build a packing checklist for your next trip, save it on your phone, or move it to another device with a code.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
