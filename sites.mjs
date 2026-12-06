@@ -54,6 +54,12 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Chores',
+    url: 'https://chores.junyahonda.com/',
+    summary: 'Make a weekly chore chart for your household and share it with everyone using a link.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
