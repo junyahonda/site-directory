@@ -95,4 +95,10 @@ export const sites = [
     summary: 'Pick beer, wine, or spirits by mood, flavor, and budget in a 21+ mobile guide.',
     status: 'live',
   },
+  {
+    name: 'Nightcap',
+    url: 'https://menu.junyahonda.com/',
+    summary: 'Scan a bar menu and discover drinks matched to your taste, privately on your phone.',
+    status: 'live',
+  },
 ];
