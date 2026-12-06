@@ -65,4 +65,10 @@ export const sites = [
     summary: 'See the top five deals posted on Slickdeals in the last 24 hours, ranked by community activity.',
     status: 'live',
   },
+  {
+    name: 'Cardwise',
+    url: 'https://cards.junyahonda.com/',
+    summary: 'Check quarterly cashback rates for Chase Freedom Flex and Discover it, or enter your monthly spending to find a complementary card.',
+    status: 'live',
+  },
 ];
