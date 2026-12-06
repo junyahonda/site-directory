@@ -48,6 +48,12 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Daily macros',
+    url: 'https://macros.junyahonda.com/',
+    summary: 'Find daily calorie and protein, carb, and fat targets from your details and goals, then privately log what you eat in your browser.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
