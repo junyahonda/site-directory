@@ -101,4 +101,10 @@ export const sites = [
     summary: 'Scan a bar menu and discover drinks matched to your taste, privately on your phone.',
     status: 'live',
   },
+  {
+    name: 'Roulette',
+    url: 'https://roulette.junyahonda.com/',
+    summary: 'Play European roulette with virtual chips, then review spin history and hot or cold number trends.',
+    status: 'live',
+  },
 ];
