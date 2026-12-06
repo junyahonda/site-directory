@@ -60,6 +60,12 @@ export const sites = [
     status: 'live',
   },
   {
+    name: 'Weekly Dinners',
+    url: 'https://meals.junyahonda.com/',
+    summary: 'Plan your dinners for the week and take one grocery list to the store, no account needed.',
+    status: 'live',
+  },
+  {
     name: 'Junya Honda Portfolio',
     url: 'https://junyahonda.com/',
     summary: 'Get to know Junya Honda through a personal portfolio of projects, work experience, and education.',
