@@ -1,5 +1,11 @@
 export const sites = [
   {
+    name: 'Animal Kiss',
+    url: 'https://animals.junyahonda.com/',
+    summary: 'Tap a random zoo animal photo to give it a cartoon kiss and meet the next of 50 species.',
+    status: 'live',
+  },
+  {
     name: 'Platewise',
     url: 'https://food.junyahonda.com/',
     summary: 'Find nearby restaurants for hearty, good-value, meat-friendly meals using OpenStreetMap data.',
