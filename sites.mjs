@@ -89,4 +89,10 @@ export const sites = [
     summary: 'Check quarterly cashback rates for Chase Freedom Flex and Discover it, or enter your monthly spending to find a complementary card.',
     status: 'live',
   },
+  {
+    name: 'Drink Picker',
+    url: 'https://drinks.junyahonda.com/',
+    summary: 'Pick beer, wine, or spirits by mood, flavor, and budget in a 21+ mobile guide.',
+    status: 'live',
+  },
 ];
