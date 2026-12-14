@@ -101,4 +101,10 @@ export const sites = [
     summary: 'Play European roulette with virtual chips, then review spin history and hot or cold number trends.',
     status: 'live',
   },
+  {
+    name: 'Pinehaven',
+    url: 'https://town.junyahonda.com/',
+    summary: 'Build and grow your own Tapped Out-style town with placeable buildings, unlockable characters, and farm crops, even offline.',
+    status: 'live',
+  },
 ];
