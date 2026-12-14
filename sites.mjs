@@ -1,5 +1,11 @@
 export const sites = [
   {
+    name: 'Everdawn: Idle Chronicles',
+    url: 'https://afk.junyahonda.com/',
+    summary: 'Summon parody heroes, battle enemies in real time, and keep earning loot while away in this idle auto-battler.',
+    status: 'live',
+  },
+  {
     name: 'Platewise',
     url: 'https://food.junyahonda.com/',
     summary: 'Find nearby restaurants for hearty, good-value, meat-friendly meals using OpenStreetMap data.',
