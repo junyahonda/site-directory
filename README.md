@@ -18,7 +18,7 @@ With Node.js 24, run the following from the repository root and open
 
 ```sh
 mkdir -p _site
-cp 404.html styles.css favicon.svg CNAME _site/
+cp 404.html privacy.html styles.css favicon.svg CNAME _site/
 node scripts/render-directory.mjs > _site/index.html
 python3 -m http.server 8000 --directory _site
 ```

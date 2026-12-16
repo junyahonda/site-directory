@@ -115,6 +115,36 @@ h1 span { color: var(--orange); }
 
 .directory { margin-top: 1.65rem; }
 
+.policy {
+  display: grid;
+  gap: .75rem;
+  margin-top: 1.65rem;
+}
+
+.policy-card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+  background: #fffdf7;
+}
+
+.policy-card h2 {
+  margin-bottom: .4rem;
+  font-size: 1.35rem;
+}
+
+.policy-card p {
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.55;
+}
+
+.policy-card a {
+  color: var(--green);
+  font-weight: 750;
+  text-underline-offset: .22em;
+}
+
 .section-header {
   display: flex;
   flex-wrap: wrap;
@@ -238,7 +268,9 @@ a:focus-visible {
 
 footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: .5rem 1rem;
   margin-top: 1.5rem;
   padding-block: 1rem 1.5rem;
   border-top: 1px solid var(--line);
@@ -246,10 +278,20 @@ footer {
   font-size: .75rem;
 }
 
+footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  color: var(--green);
+  font-weight: 750;
+  text-underline-offset: .22em;
+}
+
 @media (min-width: 42rem) {
   .masthead { padding-block: 1.6rem; }
   h1 { font-size: 4.5rem; }
-  .directory { margin-top: 2rem; }
+  .directory, .policy { margin-top: 2rem; }
+  .policy { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .site-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site { padding: 1.15rem 1.25rem .6rem; }
 }
