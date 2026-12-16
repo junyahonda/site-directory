@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { renderDirectory } from '../scripts/render-directory.mjs';
 import { sites } from '../sites.mjs';
@@ -35,7 +36,34 @@ test('the initial HTML contains all live site links without needing JavaScript',
     links.map(([, url]) => url),
     liveSites.map(({ url }) => url.replaceAll('&', '&amp;')),
   );
-  assert.doesNotMatch(html, /<script\b|<!-- site-(count|list) -->/);
+  assert.doesNotMatch(html, /<!-- site-(count|list) -->/);
+});
+
+test('the rendered directory loads AdSense once and links to the Privacy Policy', async () => {
+  const html = await renderDirectory();
+  const adSense = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6960555514609122" crossorigin="anonymous"></script>';
+  const head = html.match(/<head>([\s\S]*?)<\/head>/)[1];
+  assert.equal((head.match(/<script\b/g) || []).length, 1);
+  assert.ok(head.includes(adSense));
+  assert.match(html, /<a href="\/privacy\.html">Privacy Policy<\/a>/);
+  assert.doesNotMatch(html, /serviceWorker|localStorage|sessionStorage|indexedDB/i);
+});
+
+test('the Privacy Policy covers AdSense cookies, browser storage, and the way back', async () => {
+  const html = await readFile(new URL('../privacy.html', import.meta.url), 'utf8');
+  assert.match(html, /<h1>Privacy<br>Policy<span>\.<\/span><\/h1>/);
+  assert.match(html, /Google AdSense/);
+  assert.match(html, /cookies or similar technologies/);
+  assert.match(html, /does not use cookies, local storage, session storage, or IndexedDB/);
+  assert.match(html, /<a class="back-link" href="\/">Back to the directory/);
+  assert.match(html, /<link rel="stylesheet" href="\/styles\.css">/);
+});
+
+test('public pages do not link to GitHub or source code', async () => {
+  const rendered = await renderDirectory();
+  for (const html of [rendered, await readFile(new URL('../privacy.html', import.meta.url), 'utf8'), await readFile(new URL('../404.html', import.meta.url), 'utf8')]) {
+    assert.doesNotMatch(html, /github\.com|>Source<|>GitHub</i);
+  }
 });
 
 test('coming-soon entries show their domain as text instead of a link', async () => {
